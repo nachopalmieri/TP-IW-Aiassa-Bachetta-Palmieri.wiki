@@ -1,5 +1,3 @@
-# Entrega0 
-
 ## Integrantes 
      - Aiassa, Alejandro
      - Bachetta, Juan Ignacio
