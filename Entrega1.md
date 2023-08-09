@@ -42,7 +42,7 @@ Para los agentes inmobiliarios también se les ofrecerá una forma fácil y efec
   * Muchas de las publicaciones están desactualizadas. 
   * El usuario simplemente puede contactarse con la inmobiliaria, pero no puede tener registro de las propiedades que le interesó y realizar reseñas. 
 
-Sitio de compra/venta (por ej: MasPocoVendo)
+* Sitio de compra/venta (por ej: MasPocoVendo)
 
   VENTAJAS:
   * Es fácil de registrarse y acceder. 
