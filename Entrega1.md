@@ -54,6 +54,11 @@ Para los agentes inmobiliarios también se les ofrecerá una forma fácil y efec
   * A simple vista, no hay manera de comprobar si el vendedor es un agente inmobiliario o no.
   * El usuario simplemente puede contactarse con la inmobiliaria, pero no puede tener registro de las propiedades que le interesó y realizar reseñas. 
 
+### Alternativas Offline:
+
+* 
+*
+*
   
 ## Identificación de usuarios
 
