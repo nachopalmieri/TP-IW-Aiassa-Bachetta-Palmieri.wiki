@@ -40,7 +40,8 @@ Para los agentes inmobiliarios también se les ofrecerá una forma fácil y efec
 
   DESVENTAJAS:
   * Muchas de las publicaciones están desactualizadas. 
-  * El usuario simplemente puede contactarse con la inmobiliaria, pero no puede tener registro de las propiedades que le interesó y realizar reseñas. 
+  * El usuario simplemente puede contactarse con la inmobiliaria, pero no puede tener registro de las propiedades que le interesó y realizar reseñas.
+  * Muchas requieren de comisiones/honorarios altos.  
 
 * Sitio de compra/venta (por ej: MasPocoVendo)
 
@@ -56,9 +57,36 @@ Para los agentes inmobiliarios también se les ofrecerá una forma fácil y efec
 
 ### Alternativas Offline:
 
-* 
-*
-*
+* Anuncios publicitarios en Diarios/Revistas
+
+  VENTAJAS:
+  * Orientado al ámbito local.
+  * Fácil acceso para personas que no saben usar dispositivos como computadoras/celulares.
+
+  DESVENTAJAS:
+  * Poca información sobre la propiedad. 
+  * El usuario no puede filtrar por sus intereses.  
+  * No hay interacción con el agente inmobiliario. 
+
+* Lugar físico de Inmobiliaria
+
+  VENTAJAS:
+  * Relación cara a cara con el agente inmobiliario. 
+  * Agentes con experiencia en el ámbito local. 
+
+  DESVENTAJAS:
+  * Muchas requieren de comisiones/honorarios altos.
+  * El usuario tiene que trasladarse al lugar.
+
+* Recomendaciones de amigos/familiares
+
+  VENTAJAS:
+  * Mayor confianza.
+  * Oportunidad de acceder a una propiedad que no está publicada aún. 
+
+  DESVENTAJAS: 
+  * No es eficiente para personas que son nuevas en la ciudad.
+  * Limitado a la cantidad de contactos que tenga el usuario. 
   
 ## Identificación de usuarios
 
