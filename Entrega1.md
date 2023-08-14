@@ -103,9 +103,9 @@ Para los agentes inmobiliarios también se les ofrecerá una forma fácil y efec
 
 * Raúl Gonzalez, 35 años, ingeniero en informática, casado con 2 hijos. Está en búsqueda de una casa para comprar que tenga al menos 4 habitaciones, un patio grande con pileta, alejado del centro de la ciudad. Ingresa al sitio y se pone a ver las propiedades que hay disponibles para comprar, luego empieza a utilizar los filtros de búsqueda, le interesan varias alternativas, por lo tanto, decide guardarlas de alguna manera para decidir con su mujer. Entonces se registra en el sitio, completa su perfil, ahora tiene una funcionalidad que le permite guardar la publicación de interés para verla después. Una vez que lo decidió con su mujer, se contacta con el agente inmobiliario. Tiene un conocimiento técnico avanzado, por lo tanto, decide acceder al sitio desde su computadora. 
 
-* Mónica Galetto, 30 años, trabaja hace 6 años en una inmobiliaria reconocida de la ciudad. 
-
-
-
+* Mónica Galetto, 30 años, trabaja hace 6 años como agente inmobiliaria. Desea vender un listado de propiedades, para ello, necesita de un sitio al que accedan una gran cantidad de usuarios interesados, con la posibilidad de establecer una relación y llegar a un acuerdo con éstos. Está interesada en destacar sus publicaciones y recibir reseñas positivas de sus clientes para mejorar su reputación en el ámbito local de inmobiliarias. 
 
 ## Escenarios de Uso 
+*
+*
+*
