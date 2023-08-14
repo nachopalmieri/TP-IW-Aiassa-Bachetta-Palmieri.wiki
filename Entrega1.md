@@ -92,9 +92,9 @@ Para los agentes inmobiliarios también se les ofrecerá una forma fácil y efec
 
 ### Clases de Usuario
 
-* Usuario Anónimo: Personas no-registradas que sólo ingresan para visualizar contenido de interés y luego marcharse.
-* Usuario Estándar: 
-* Usuario Administrador: 
+* Usuario - Clientes: Personas que pueden registrarse, crearse un perfil, buscar y ver propiedades, calificar inmobiliarias, guardar propiedades de interés. 
+* Usuario - Agentes inmobiliarios: Personas que prestan un servicio, cuentan con un perfil verificado, pueden crear o eliminar publicaciones de propiedades para alquilar o vender y ver las calificaciones de los clientes. 
+* Usuario Administrador: Persona encargada de administrar el sitio, revisando y moderando las publicaciones y calificaciones de los usuarios (clientes y agentes inmobiliarios). 
 
 
 ### Perfiles de usuarios
