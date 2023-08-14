@@ -92,12 +92,20 @@ Para los agentes inmobiliarios también se les ofrecerá una forma fácil y efec
 
 ### Clases de Usuario
 
-* Usuario - Clientes: Personas que pueden registrarse, crearse un perfil, buscar y ver propiedades, calificar inmobiliarias, guardar propiedades de interés. 
-* Usuario - Agentes inmobiliarios: Personas que prestan un servicio, cuentan con un perfil verificado, pueden crear o eliminar publicaciones de propiedades para alquilar o vender y ver las calificaciones de los clientes. 
-* Usuario Administrador: Persona encargada de administrar el sitio, revisando y moderando las publicaciones y calificaciones de los usuarios (clientes y agentes inmobiliarios). 
+* Usuarios no registrados: Personas no registradas que pueden ver las propiedades de la página principal, pero no pueden acceder a funcionalidades como calificar inmobiliarias, guardar propiedades de interés, contactarse con la inmobiliaria. 
+* Usuario - Clientes: Personas registradas que pueden buscar y ver propiedades, calificar inmobiliarias, guardar propiedades de interés, contactarse con la inmobiliaria.
+* Usuario - Agentes inmobiliarios: Personas que prestan un servicio, cuentan con un perfil verificado, pueden crear o eliminar publicaciones de propiedades para alquilar o vender, recibir calificaciones/reseñas de los clientes, responder consultas de los clientes. 
+* Usuario Administrador: Persona encargada de administrar el sitio para mantener la integridad y que todo funcione bien, revisando y moderando las publicaciones y calificaciones de los usuarios (clientes y agentes inmobiliarios). 
 
 
 ### Perfiles de usuarios
+* Ignacio Perez, 18 años, se muda a una ciudad para empezar una nueva carrera universitaria. Quiere encontrar un departamento para alquilar, con un precio accesible, en lo posible que sea cercano al establecimiento universitario. Por lo tanto, se registra en el sitio, completa su perfil, utiliza los filtros de búsqueda de acuerdo a sus intereses, visualiza las publicaciones que cumplan con los filtros, finalmente encuentra una propiedad acorde a lo establecido y se contacta con el agente inmobiliario mediante un link que lo redirige al contacto de WhatsApp. Tiene un conocimiento técnico básico, por lo tanto, decide acceder al sitio desde su celular.
+
+* Raúl Gonzalez, 35 años, ingeniero en informática, casado con 2 hijos. Está en búsqueda de una casa para comprar que tenga al menos 4 habitaciones, un patio grande con pileta, alejado del centro de la ciudad. Ingresa al sitio y se pone a ver las propiedades que hay disponibles para comprar, luego empieza a utilizar los filtros de búsqueda, le interesan varias alternativas, por lo tanto, decide guardarlas de alguna manera para decidir con su mujer. Entonces se registra en el sitio, completa su perfil, ahora tiene una funcionalidad que le permite guardar la publicación de interés para verla después. Una vez que lo decidió con su mujer, se contacta con el agente inmobiliario. Tiene un conocimiento técnico avanzado, por lo tanto, decide acceder al sitio desde su computadora. 
+
+* Mónica Galetto, 30 años, trabaja hace 6 años en una inmobiliaria reconocida de la ciudad. 
+
+
 
 
 ## Escenarios de Uso 
