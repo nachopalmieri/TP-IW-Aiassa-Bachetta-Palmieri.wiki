@@ -99,6 +99,7 @@ Para los agentes inmobiliarios también se les ofrecerá una forma fácil y efec
 
 
 ### Perfiles de usuarios
+
 * Ignacio Perez, 18 años, se muda a una ciudad para empezar una nueva carrera universitaria. Quiere encontrar un departamento para alquilar, con un precio accesible, en lo posible que sea cercano al establecimiento universitario. Por lo tanto, se registra en el sitio, completa su perfil, utiliza los filtros de búsqueda de acuerdo a sus intereses, visualiza las publicaciones que cumplan con los filtros, finalmente encuentra una propiedad acorde a lo establecido y se contacta con el agente inmobiliario mediante un link que lo redirige al contacto de WhatsApp. Tiene un conocimiento técnico básico, por lo tanto, decide acceder al sitio desde su celular.
 
 * Raúl Gonzalez, 35 años, ingeniero en informática, casado con 2 hijos. Está en búsqueda de una casa para comprar que tenga al menos 4 habitaciones, un patio grande con pileta, alejado del centro de la ciudad. Ingresa al sitio y se pone a ver las propiedades que hay disponibles para comprar, luego empieza a utilizar los filtros de búsqueda, le interesan varias alternativas, por lo tanto, decide guardarlas de alguna manera para decidir con su mujer. Entonces se registra en el sitio, completa su perfil, ahora tiene una funcionalidad que le permite guardar la publicación de interés para verla después. Una vez que lo decidió con su mujer, se contacta con el agente inmobiliario. Tiene un conocimiento técnico avanzado, por lo tanto, decide acceder al sitio desde su computadora. 
@@ -106,6 +107,11 @@ Para los agentes inmobiliarios también se les ofrecerá una forma fácil y efec
 * Mónica Galetto, 30 años, trabaja hace 6 años como agente inmobiliaria. Desea vender un listado de propiedades, para ello, necesita de un sitio al que accedan una gran cantidad de usuarios interesados, con la posibilidad de establecer una relación y llegar a un acuerdo con éstos. Está interesada en destacar sus publicaciones y recibir reseñas positivas de sus clientes para mejorar su reputación en el ámbito local de inmobiliarias. 
 
 ## Escenarios de Uso 
-*
-*
-*
+
+* Crear una publicación: un usuario tiene una nueva propiedad que quiere vender, por lo tanto, utiliza nuestro sitio para llegar a posibles clientes. Para ello debe registrarse si es la primera vez y validar la cuenta con su correo electrónico, si ya tiene una cuenta, debe iniciar sesión con sus datos correspondientes. Una vez que ingresó al sitio, debe presionar en "Crear publicación", esto muestra en pantalla un formulario de carga para que se complete con los datos de la propiedad, como por ejemplo: tipo de operación (venta/alquiler), tipo de propiedad, descripción, ubicación, precio, fotos, etc. Al terminar de cargar todos los datos, presiona en "Publicar" y la publicación se muestra en el feed. 
+
+* Buscar una publicación: un usuario que está interesado en comprar/alquilar una propiedad, utiliza nuestro sitio para encontrar una propiedad que se adapte a sus intereses. El usuario puede visualizar en el feed las publicaciones, para encontrar más fácil publicaciones que se adapten a sus intereses, puede utilizar los filtros de ubicación, tipo de propiedad, características de la propiedad y/o tipo de operación (compra/alquiler). Para ello el usuario no necesita estar registrado en el sitio. Si el usuario desea guardar una publicación de interés para luego visualizarla en otro momento, debe estar registrado y logueado.
+
+* Realizar una reseña: un usuario que utilizó el servicio de un agente inmobiliario que ya publicó en el sitio, desea realizar una reseña para calificar su experiencia con el agente. Para ello, el usuario debe estar registrado y haber iniciado sesión con su cuenta, acceder al perfil del agente y utilizar la acción "Escribir una reseña", escribe la reseña y presiona en "Aceptar". Una vez hecho eso, la reseña fue publicada en el perfil del agente inmobiliario, visualizando la misma a todos los usuarios que ingresen a su perfil. 
+
+* Contacto con el agente inmobiliario: un usuario interesado en una propiedad quiere contactarse con el agente y realizar preguntas sobre el alquiler/venta de la propiedad y/o programas visitas, para ello, el usuario debe estar registrado y haber iniciado sesión con su cuenta, una vez hecho eso, presiona en "Contactar al agente" y eso lo redirige un formulario en el que puede cargar su consulta, la cuál va a recibir el agente correspondiente. 
