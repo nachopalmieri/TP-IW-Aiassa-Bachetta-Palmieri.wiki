@@ -4,7 +4,7 @@
 
 
 # Diagrama de páginas
-## Flujo de páginas para crear una publicación ("Hit") y mostrarlos en el feed
+## Flujo de páginas para crear una publicación y mostrarlos en el feed
 
 
 
