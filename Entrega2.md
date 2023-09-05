@@ -6,4 +6,4 @@ Link: [TuLugar](https://tulugar.onrender.com/)
 
 # Diagrama Flujo de páginas de registración y activación de usuarios.
 
-![Diagrama de flujo de registro y activación de usuarios](https://github.com/nachopalmieri/TP-IW-Aiassa-Bachetta-Palmieri/assets/65475909/2b34f1d4-e5b7-4a92-b64e-19d377990883)
+![Flujo de registro y activación de usuarios](https://github.com/nachopalmieri/TP-IW-Aiassa-Bachetta-Palmieri/assets/69483073/d31b8dc8-ce10-4d9c-b111-bf58ee2fd4cd)
