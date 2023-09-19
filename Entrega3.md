@@ -5,7 +5,8 @@
 # Diagrama de estado
 
 ## Diagrama de estado de una publicación
-![EstadoPublicacion](https://github.com/nachopalmieri/TP-IW-Aiassa-Bachetta-Palmieri/assets/69483073/038e7803-058d-4763-8551-3735ccbdd612)
+![EstadoPublicacion (1)](https://github.com/nachopalmieri/TP-IW-Aiassa-Bachetta-Palmieri/assets/69483073/80c62b60-33de-400a-bf1b-98194e65df3f)
+
 
 
 # Diagrama de páginas (extra)
