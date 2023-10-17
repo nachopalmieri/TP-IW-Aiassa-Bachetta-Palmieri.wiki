@@ -1,5 +1,6 @@
 # Modelo de datos de contenido
-![DiagramaDatos (1)](https://github.com/nachopalmieri/TP-IW-Aiassa-Bachetta-Palmieri/assets/69483073/c8ec5fd4-e18a-452f-a76e-10aa34c98dc7)
+![DiagramaDatos (4)](https://github.com/nachopalmieri/TP-IW-Aiassa-Bachetta-Palmieri/assets/69483073/9da0dc76-8898-46b4-b8e1-e80e3d44d4c7)
+
 
 
 # Diagrama de estado
